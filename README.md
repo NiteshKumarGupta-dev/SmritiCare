@@ -257,7 +257,7 @@ Aligned with **National Programme for Health Care of the Elderly (NPHCE)** and *
 |---|---|
 | *Sumit Yadav* | Team Lead · Product & UI/UX |
 | *Nitesh Kumar* | Frontend Development |
-| *Mohit* | Backend Development |
+| *Mohit Kumar* | Backend Development |
 | *Nikhil* | AI / ML |
 | *Vikas* | Research & Documentation |
 | *Priyanka* | Testing & Presentation |
